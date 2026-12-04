@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://github.com/seeARMS/keystone"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "e5e93afc162382446efc1884d237cfa8bfb1bf20b58e8c14d1bce61fc49e6991"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "6cc6cc139f60d34d4fcb7b054a3e46a169255eafe96a3900059b492c0a15c8d5"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -345,8 +345,8 @@ class Keystone < Formula
   def caveats
     <<~EOS
       Run keystone macos setup to configure UniFi Protect and PostgreSQL.
-      Start desktop services with brew services start postgresql@18 and brew services start keystone.
-      For headless boot or the virtual AI Port on TCP 443, run sudo keystone macos install-daemons.
+      Start Keystone and PostgreSQL with sudo keystone macos install-daemons.
+      System LaunchDaemons have Local Network access for UDP discovery.
       Ollama is optional. Install it with brew install ollama, or configure your vision endpoint.
     EOS
   end
