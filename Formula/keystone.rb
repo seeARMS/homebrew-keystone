@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://github.com/seeARMS/keystone"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "e5e93afc162382446efc1884d237cfa8bfb1bf20b58e8c14d1bce61fc49e6991"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.6.tar.gz"
+  sha256 "4b1afd6811d2ac05bf595bf994fc1cd3ad69db87a6eacd63f5222f2bc5fddd2b"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -42,18 +42,18 @@ class Keystone < Formula
     end
 
     resource "httpcore2" do
-      url "https://files.pythonhosted.org/packages/41/b8/9d380c914fa04858b241e4a83e3b45f6f0518a839d221e4f4472498aedb9/httpcore2-2.17.1-py3-none-any.whl"
-      sha256 "b2c2d4eea12e99def2ff6df2b3c79db51a443af605ba05aff597dea495a0a5f8"
+      url "https://files.pythonhosted.org/packages/66/7c/20362d5cb203f5be2b182128967b5fb77dbeb159a5bcda4402468c9b24b0/httpcore2-2.18.0-py3-none-any.whl"
+      sha256 "6e41b9eb2ab5ec4a295cdb5aafe829bc927870fea18c08b68a59e38401727486"
     end
 
     resource "httpx2" do
-      url "https://files.pythonhosted.org/packages/06/8f/c27911a14599cf1193f7a23bae6cf8c0cbed6526dc2919a44c5fbf355237/httpx2-2.17.1-py3-none-any.whl"
-      sha256 "8bfe9522275b4ba60161493b4cd22d2c397ad31e52e99a594c46c91a519beae6"
+      url "https://files.pythonhosted.org/packages/a8/a5/fe74fb4529649e553510ab82feb8108e2994935b52ff7e6afe7188d895ed/httpx2-2.18.0-py3-none-any.whl"
+      sha256 "38208e71fc37da11d103abdcfa47811d3c18eb0f4d1bcab87c7734fc8857e9bf"
     end
 
     resource "huggingface-hub" do
-      url "https://files.pythonhosted.org/packages/2f/fa/918231dbefebfee731685a29f7677c7105bf59901532c416aa333a91959f/huggingface_hub-2.5.0-py3-none-any.whl"
-      sha256 "f8565260f2031f5a62301d01d8d80bf6f889390f3c3f1b1cfe6d7e10b5a02db8"
+      url "https://files.pythonhosted.org/packages/c1/ef/3987f7d9ac4af5b5c2b357af7b3a8c3fb5e54a06f41969faf2270737c992/huggingface_hub-2.6.0-py3-none-any.whl"
+      sha256 "d3b9bd106a477dc45cff89c2dff8877ea5bb6938c0b8427dba02a8a7f6fcbe79"
     end
 
     resource "multidict" do
@@ -260,8 +260,8 @@ class Keystone < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl"
-    sha256 "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    url "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl"
+    sha256 "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
   end
 
   resource "packaging" do
@@ -345,8 +345,8 @@ class Keystone < Formula
   def caveats
     <<~EOS
       Run keystone macos setup to configure UniFi Protect and PostgreSQL.
-      Start desktop services with brew services start postgresql@18 and brew services start keystone.
-      For headless boot or the virtual AI Port on TCP 443, run sudo keystone macos install-daemons.
+      Start Keystone and PostgreSQL with sudo keystone macos install-daemons.
+      System LaunchDaemons have Local Network access for UDP discovery.
       Ollama is optional. Install it with brew install ollama, or configure your vision endpoint.
     EOS
   end
