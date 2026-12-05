@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://github.com/seeARMS/keystone"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.7.tar.gz"
-  sha256 "a57c7bfaaf2edc2db1b27063b272d623cc6c9592b4569469156a9f979c656471"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.8.tar.gz"
+  sha256 "9b483f30c8e8df928a1be7d2301582b2a97ab343901f6e11dbaa8cd97b264d62"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
