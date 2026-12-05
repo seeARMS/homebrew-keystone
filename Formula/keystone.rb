@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://github.com/seeARMS/keystone"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.8.tar.gz"
-  sha256 "9b483f30c8e8df928a1be7d2301582b2a97ab343901f6e11dbaa8cd97b264d62"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.9.tar.gz"
+  sha256 "25a081b6bf2433d99b90ee17d8ad78e67a7e04f11160f839153330965cdf04d0"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -154,8 +154,8 @@ class Keystone < Formula
     end
 
     resource "humanfriendly" do
-      url "https://files.pythonhosted.org/packages/f0/0f/310fb31e39e2d734ccaa2c0fb981ee41f7bd5056ce9bc29b2248bd569169/humanfriendly-10.0-py2.py3-none-any.whl"
-      sha256 "1697e1a8a8f550fd43c2865cd84542fc175a61dcb779b6fee18cf6b6ccba1477"
+      url "https://files.pythonhosted.org/packages/23/2a/7db7d97bcb0e3ba7846805b745aa1eb3acbce80f0028c9828056e09b6273/humanfriendly-10.1-py2.py3-none-any.whl"
+      sha256 "4b81ab6caae69668d04ba85f5446bf193a96e98ecc585ed211043892e912ac87"
     end
 
     resource "mpmath" do
