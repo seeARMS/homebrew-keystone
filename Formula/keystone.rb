@@ -3,9 +3,9 @@ class Keystone < Formula
   include Language::Python::Virtualenv
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
-  homepage "https://github.com/seeARMS/keystone"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.9.tar.gz"
-  sha256 "25a081b6bf2433d99b90ee17d8ad78e67a7e04f11160f839153330965cdf04d0"
+  homepage "https://keystone.armstr.ng"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.10.tar.gz"
+  sha256 "d08fb30220698d139f5d915abb9b2be56fdc2e72d03af21198a6da2b7f762e40"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
