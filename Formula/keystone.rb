@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://keystone.armstr.ng"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.11.tar.gz"
-  sha256 "6e3817ad15d5a8b64d55ef5ac1b2e5740df462d79eb4fcad0d46e81de6745b34"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.12.tar.gz"
+  sha256 "c11a593a4a30f1bb23edaeaa455ab3460a3bc4fc01f00f9d796e695f1565463f"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -37,8 +37,8 @@ class Keystone < Formula
     end
 
     resource "hf-xet" do
-      url "https://files.pythonhosted.org/packages/d4/f2/ef25e2085e92dcaeaa675331e443923aed2006f6fe2d984e15d8b8d40766/hf_xet-1.8.0-cp38-abi3-macosx_11_0_arm64.whl"
-      sha256 "3e8934784425781f0f779b91044df441f3a7af4dab47375d7e3aeaecbb8eecb4"
+      url "https://files.pythonhosted.org/packages/9a/81/e58d9a7790b05d6a8cbcc542780ebef1683595b67a7be077454693d609e8/hf_xet-1.8.2-cp38-abi3-macosx_11_0_arm64.whl"
+      sha256 "64917f32e5e92494afec745d5cdaddf0cd9a3dbb7939eeb1b223c5a5e108457e"
     end
 
     resource "httpcore2" do
@@ -134,8 +134,8 @@ class Keystone < Formula
     end
 
     resource "hf-xet" do
-      url "https://files.pythonhosted.org/packages/97/74/d89d5235524bc14d8519e12ca8bc5204f45009ae83d63a410f52c29eb4a8/hf_xet-1.8.0-cp38-abi3-macosx_10_12_x86_64.whl"
-      sha256 "e00d8f60170cd3dd55d98306e41dbaf28b27ff1bcfefbfa84279d197221be83e"
+      url "https://files.pythonhosted.org/packages/0b/0c/15a7d57b27fb6167acd9af14808384b613882dc3e9ee7dd5ff3682648970/hf_xet-1.8.2-cp38-abi3-macosx_10_12_x86_64.whl"
+      sha256 "76fc28c461ccefc2cdb6903d708699fd04ab77476820acf4100f7f9665a73501"
     end
 
     resource "httpcore" do
