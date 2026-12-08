@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://keystone.armstr.ng"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "d08fb30220698d139f5d915abb9b2be56fdc2e72d03af21198a6da2b7f762e40"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "6e3817ad15d5a8b64d55ef5ac1b2e5740df462d79eb4fcad0d46e81de6745b34"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -42,13 +42,13 @@ class Keystone < Formula
     end
 
     resource "httpcore2" do
-      url "https://files.pythonhosted.org/packages/66/7c/20362d5cb203f5be2b182128967b5fb77dbeb159a5bcda4402468c9b24b0/httpcore2-2.18.0-py3-none-any.whl"
-      sha256 "6e41b9eb2ab5ec4a295cdb5aafe829bc927870fea18c08b68a59e38401727486"
+      url "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl"
+      sha256 "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252"
     end
 
     resource "httpx2" do
-      url "https://files.pythonhosted.org/packages/a8/a5/fe74fb4529649e553510ab82feb8108e2994935b52ff7e6afe7188d895ed/httpx2-2.18.0-py3-none-any.whl"
-      sha256 "38208e71fc37da11d103abdcfa47811d3c18eb0f4d1bcab87c7734fc8857e9bf"
+      url "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl"
+      sha256 "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372"
     end
 
     resource "huggingface-hub" do
