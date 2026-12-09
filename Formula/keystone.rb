@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://keystone.armstr.ng"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.12.tar.gz"
-  sha256 "c11a593a4a30f1bb23edaeaa455ab3460a3bc4fc01f00f9d796e695f1565463f"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.13.tar.gz"
+  sha256 "3900070a4c4271b9ccb8f71b5fa01c2ca4a6d4774b70d639db3568f56895476d"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -240,8 +240,8 @@ class Keystone < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/89/27/26e0ff3ad56081f0b33527ca308ff7ca75bbb6783013f63ba4f1f6cfa894/filelock-4.3.3-py3-none-any.whl"
-    sha256 "a03c1dac54ffe24bd0e8478b37aa19d8f89186a9ccc90e2acac88ad809deb3b3"
+    url "https://files.pythonhosted.org/packages/e3/88/614af9f7f73746f5fb3676485db921d8f9ca2be66c472f001d3bcbbb90a2/filelock-4.4.0-py3-none-any.whl"
+    sha256 "3f358d2245d3f320aded769a649944f75dfa20471b071d2f3ae2702b7c5f1029"
   end
 
   resource "flatbuffers" do
