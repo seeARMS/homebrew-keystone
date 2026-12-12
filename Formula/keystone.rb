@@ -4,8 +4,8 @@ class Keystone < Formula
 
   desc "Local AI Key and virtual AI Port for UniFi Protect"
   homepage "https://keystone.armstr.ng"
-  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.13.tar.gz"
-  sha256 "3900070a4c4271b9ccb8f71b5fa01c2ca4a6d4774b70d639db3568f56895476d"
+  url "https://github.com/seeARMS/keystone/archive/refs/tags/v0.1.14.tar.gz"
+  sha256 "8e98f4cd3df28dc4be3e08f79475f3400bfa238c376a9e88f7c8115fa47d140f"
   license "Apache-2.0"
 
   depends_on "ffmpeg"
@@ -52,8 +52,8 @@ class Keystone < Formula
     end
 
     resource "huggingface-hub" do
-      url "https://files.pythonhosted.org/packages/c1/ef/3987f7d9ac4af5b5c2b357af7b3a8c3fb5e54a06f41969faf2270737c992/huggingface_hub-2.6.0-py3-none-any.whl"
-      sha256 "d3b9bd106a477dc45cff89c2dff8877ea5bb6938c0b8427dba02a8a7f6fcbe79"
+      url "https://files.pythonhosted.org/packages/e7/1d/f38f1969e053cca5392d8dd6582f945df1d8a11ea32e9364a337c0c859aa/huggingface_hub-2.7.0-py3-none-any.whl"
+      sha256 "25ba03433b07d6283d9e2e44dec70dc81995018c2800d72653dcb2ec2a2f8ad6"
     end
 
     resource "multidict" do
@@ -240,8 +240,8 @@ class Keystone < Formula
   end
 
   resource "filelock" do
-    url "https://files.pythonhosted.org/packages/e3/88/614af9f7f73746f5fb3676485db921d8f9ca2be66c472f001d3bcbbb90a2/filelock-4.4.0-py3-none-any.whl"
-    sha256 "3f358d2245d3f320aded769a649944f75dfa20471b071d2f3ae2702b7c5f1029"
+    url "https://files.pythonhosted.org/packages/44/5d/bbfbb4081910aea682908901ccceb34158e6bc97f575c75e9841b4037946/filelock-4.5.1-py3-none-any.whl"
+    sha256 "45cc800b5371a30a688357e39462584ea36dfacc1409aa6e9fc384de395922aa"
   end
 
   resource "flatbuffers" do
@@ -260,8 +260,8 @@ class Keystone < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/1a/b2/3b613e8a32f9de30d202ae40031f4946248eb716797a3ecb4fc9d9610ef5/idna-3.21-py3-none-any.whl"
-    sha256 "387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"
+    url "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl"
+    sha256 "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
   end
 
   resource "packaging" do
@@ -275,13 +275,13 @@ class Keystone < Formula
   end
 
   resource "pip" do
-    url "https://files.pythonhosted.org/packages/07/25/ee8c38ae72d66b844ce8eb9711ba905dba21ca1a8a0c960057c41cd23337/pip-26.3-py3-none-any.whl"
-    sha256 "f3b60b20ffaadd4415ed7957212a38ac63fa4c5fa375bd0f4a797777940fad13"
+    url "https://files.pythonhosted.org/packages/81/58/267b69da183283de67d6f1567dca30b7725f556a5a96451a096e426097e4/pip-26.3.1-py3-none-any.whl"
+    sha256 "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb"
   end
 
   resource "protobuf" do
-    url "https://files.pythonhosted.org/packages/32/72/98342feb672507c8f3a69e34b4fa8961f608edba5c1a48a6f47156d92cb5/protobuf-7.36.2-cp310-abi3-macosx_10_9_universal2.whl"
-    sha256 "cbc70b17ee27e28894c7fee8bb04be1abead49e936bc70eb60052531eee2079e"
+    url "https://files.pythonhosted.org/packages/53/e5/f82eb3a0ea14f7894eaa586320f3b62765365c2b49de1669836f2bc1f697/protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl"
+    sha256 "707d3e47a92fa0756dba406fef964afd19b43983dbeb95fda408c9915b78cd18"
   end
 
   resource "pycparser" do
